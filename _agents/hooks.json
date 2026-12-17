@@ -1,0 +1,25 @@
+{
+  "dotmode": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python ../hooks/dotmode_hook.py SessionStart",
+        "timeout": 3
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python ../hooks/dotmode_hook.py PreInvocation",
+        "timeout": 3
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python ../hooks/dotmode_hook.py Stop",
+        "timeout": 3
+      }
+    ]
+  }
+}
